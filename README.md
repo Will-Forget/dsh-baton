@@ -108,6 +108,8 @@ Queue and steer: the first task is running, the steer joins the same turn, and t
 
 **In short: hand over the big, long jobs.** With Claude Code the total cost, DeepSeek included, is 51–78% lower. With Codex on GPT-6 Astra it is 47–81% lower, and the long kanban app takes 16.01% of a ChatGPT Plus 5-hour window instead of 86.01%.
 
+Tasks 1–3 were measured on 25–29 October 2026 with DeepSeek V4.1 Flash 1017. Current versions think more and do the work well, but DeepSeek may cost more than the tables show, and a hand-over takes longer than GPT working alone. If you want to save your main agent's quota and are not in a hurry, it is still a good way to work.
+
 **Hand it over:** big jobs, long jobs, and whenever the 5-hour window is running low. The main agent's own spend drops 61–87% on every task and model.
 
 **The three test tasks**, asked the way a user would (the requests are in Chinese, linked as written):
